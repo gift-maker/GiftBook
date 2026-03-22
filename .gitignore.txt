@@ -1,0 +1,23 @@
+# 忽略 Qt 自动生成的构建文件夹
+build/
+Build/
+*Qt_6_9_2*
+
+# 忽略 Qt Creator 的用户设置
+*.user
+*.user.*
+
+# 忽略 Android 编译生成的临时文件
+.gradle/
+captures/
+networkConfig/
+*.keystore
+!/grounding-line.keystore
+*.jks
+*.apk
+*.aar
+*.ap_
+
+# 忽略操作系统生成的碎文件
+.DS_Store
+Thumbs.db
